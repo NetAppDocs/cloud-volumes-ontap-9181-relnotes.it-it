@@ -20,6 +20,15 @@ Per conoscere le funzionalità di Cloud Volumes ONTAP introdotte nelle ultime ve
 
 
 
+[[9-18-1-p8-30-october-2026]]
+== 9.18.1 P8 (30 ottobre 2026)
+
+La patch Cloud Volumes ONTAP 9.18.1 P8 è ora disponibile per la distribuzione e l'aggiornamento su AWS, Azure e Google Cloud. La Console ti chiederà di aggiornare i tuoi sistemi esistenti a questa versione della patch.
+
+link:https://mysupport.netapp.com/site/products/all/details/cloud-volumes-ontap/downloads-tab/download/62632/9.18.1P8["Visualizza l'elenco dei bug risolti nella patch P8"^] (accesso al sito di supporto NetApp richiesto).
+
+
+
 [[9-18-1-p3-22-july-2026]]
 == 9.18.1 P3 (22 luglio 2026)
 
